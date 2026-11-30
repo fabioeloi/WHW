@@ -51,5 +51,14 @@ them.
 Shipped: repo hygiene (LICENSE MIT, READMEs EN+pt-BR, ACKNOWLEDGMENTS,
 CHANGELOG, CONTRIBUTING, CODE_OF_CONDUCT, SECURITY), `package.json`
 (`@fabioeloi/whw`, zero deps, Node ≥ 22.13), `.gitignore`, `.editorconfig`,
-`whw.config.json`; branch renamed to `main`. Evidence: file tree + `whw wave
-new` smoke tests. Follow-ups: none.
+`whw.config.json`; default branch `main`.
+
+Evidence (letters A–C):
+
+- Plan: `docs/how/wave-001-repo-scaffold.md`
+- Manifest: `planning/wave-001-repo-scaffold.hygiene.json`
+- Contract: `docs/what/repo-root-hygiene.md`
+- Tests: `node --test tests/unit/repo-scaffold-hygiene.test.js` (5 pass)
+- Gates: `node ./bin/whw.js gate run --tier pr` GO on wave 001 C
+
+Follow-ups: none.
