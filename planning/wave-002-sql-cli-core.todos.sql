@@ -4,7 +4,7 @@
 -- Idempotent: re-syncing never downgrades `done`. Close with `whw close wave-002-sql-cli-core`.
 
 INSERT INTO todos (ref, title, status, track, step, letter, adr, notes) VALUES
-  ('wave002-A', 'Wave 002 A — Plan: sql-cli-core', 'pending', 'wave-002-sql-cli-core', 1, 'A', '0005', 'Seed planning + branch per letter. PR A: this seed file.'),
+  ('wave002-A', 'Wave 002 A — Plan: sql-cli-core', 'pending', 'wave-002-sql-cli-core', 1, 'A', '0005', 'Seed + planning/wave-002-sql-cli-core.scope.md; branch wave002/a-sql-cli-core-ed4e.'),
   ('wave002-B', 'Wave 002 B — Build: sql-cli-core', 'pending', 'wave-002-sql-cli-core', 2, 'B', '0005', 'Implement the wave scope. Small PRs only.'),
   ('wave002-C', 'Wave 002 C — Verify: sql-cli-core', 'pending', 'wave-002-sql-cli-core', 3, 'C', '0005', 'Tests + `whw gate run --tier pr` green.'),
   ('wave002-D', 'Wave 002 D — Decide: sql-cli-core', 'pending', 'wave-002-sql-cli-core', 4, 'D', '0005', 'Append the ADR addendum recording the decision. (ADR 0005)'),
