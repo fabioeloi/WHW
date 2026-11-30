@@ -1,0 +1,26 @@
+{
+  "track": "wave-001-repo-scaffold",
+  "adr": "0001",
+  "description": "Wave 001 B hygiene contract — root files that must exist on main.",
+  "rootFiles": [
+    "LICENSE",
+    "README.md",
+    "README.pt-BR.md",
+    "ACKNOWLEDGMENTS.md",
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "WHY.md",
+    "AGENTS.md",
+    "package.json",
+    "whw.config.json",
+    ".editorconfig",
+    ".gitignore"
+  ],
+  "package": {
+    "license": "MIT",
+    "enginesNodeMin": "22.13.0",
+    "runtimeDependenciesMustBeEmpty": true
+  }
+}
