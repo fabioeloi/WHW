@@ -8,7 +8,7 @@ INSERT INTO todos (ref, title, status, track, step, letter, adr, notes) VALUES
   ('wave001-B', 'Wave 001 B — Build: repo-scaffold', 'pending', 'wave-001-repo-scaffold', 2, 'B', '0001', 'Implement the wave scope. Small PRs only.'),
   ('wave001-C', 'Wave 001 C — Verify: repo-scaffold', 'pending', 'wave-001-repo-scaffold', 3, 'C', '0001', 'tests/unit/repo-scaffold-hygiene.test.js + gate run --tier pr'),
   ('wave001-D', 'Wave 001 D — Decide: repo-scaffold', 'pending', 'wave-001-repo-scaffold', 4, 'D', '0001', 'ADR 0001 addendum evidence refresh (plan, manifest, tests)'),
-  ('wave001-E', 'Wave 001 E — Close: repo-scaffold', 'pending', 'wave-001-repo-scaffold', 5, 'E', '0001', 'Run `whw close <wave>` (applies the .done.sql, runs sync gates).')
+  ('wave001-E', 'Wave 001 E — Close: repo-scaffold', 'pending', 'wave-001-repo-scaffold', 5, 'E', '0001', 'docs/how/wave-001-close.md; operator runs whw close wave-001-repo-scaffold')
 ON CONFLICT (ref) DO UPDATE SET
   title = excluded.title, track = excluded.track, step = excluded.step,
   letter = excluded.letter, adr = excluded.adr, notes = excluded.notes,
